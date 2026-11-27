@@ -30,3 +30,5 @@ v2.5.2 c ircbot/c/releases.txt v2.5.1
 v2.5.2 rs ircbot/rs/releases.txt v2.5.1
 v2.5.3 c ircbot/c/releases.txt v2.5.1
 v2.5.3 rs ircbot/rs/releases.txt v2.5.1
+v2.5.4 c ircbot/c/releases.txt v2.5.3
+v2.5.4 rs ircbot/rs/releases.txt v2.5.3
